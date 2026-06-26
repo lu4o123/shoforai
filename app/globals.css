@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --primary: #378ADD;
+  --primary-dark: #2563EB;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #1A1A1A;
+  background: #ffffff;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-[#378ADD] hover:bg-[#2563EB] text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-200;
+  }
+  .btn-secondary {
+    @apply bg-white hover:bg-gray-50 text-[#1A1A1A] font-semibold py-3 px-6 rounded-lg border border-[#E5E7EB] transition-colors duration-200;
+  }
+  .card {
+    @apply bg-white border border-[#E5E7EB] rounded-xl shadow-sm;
+  }
+}
